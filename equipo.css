@@ -1,0 +1,47 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    }
+    body{
+    background-color: darkgrey;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    }
+    .jugador{
+    width: 20%;
+    height: 80%;
+    background-color: lightblue;
+    border-radius: 10px;
+    border: 3px solid white ;
+    margin-top:3%;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    text-align: start;
+    cursor: pointer;
+    flex-direction: column;
+    }
+    .zona{
+    height: 25%;
+    width: 100%;
+    background-color: green;
+    border: 3px dashed lime;
+    color: white;
+    text-align: center;
+    display: flex;
+    gap: 2%;
+    justify-content: center;
+    }
+    .cancha{
+    background-color: green;
+    height: 90vh;
+    aspect-ratio: 1/1;
+    border: .2rem solid white;
+    border-radius: 1rem;
+
+    }
+ 
+   
